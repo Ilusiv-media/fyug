@@ -35,14 +35,14 @@ codex plugin marketplace add Ilusiv-media/fyug
 codex plugin add fyug@fyug
 ```
 
-## The in-chat player and the full product
+## The in-chat player and the desktop app
 
-The in-chat player runs the piece in your browser, with a reduced set of
-instruments and effects. On the web it sits beside the chat and lets you
-download the piece or share a link to it; on a phone the music stops when the
-player is off screen. Fyug itself is a native app that plays live on your
-machine, in the background, with every instrument, your own samples and a
-view of the piece. A downloaded piece opens there with `fyug play`:
+The in-chat player runs the piece in your browser. On the web it sits beside
+the chat and lets you download the piece or share a link to it; on a phone the
+music stops when the player is off screen. The desktop app, Fyug, adds more:
+it is a native app that plays live on your machine, in the background, with
+every instrument, your own samples and a view of the piece. A downloaded piece
+opens there with `fyug play`:
 
 https://github.com/Ilusiv-media/fyug#install
 
