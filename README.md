@@ -46,7 +46,6 @@ Other ways to install, from the same release:
 - **Claude Desktop:** download the `.mcpb` bundle for your platform from the
   [latest release](https://github.com/Ilusiv-media/fyug/releases/latest) and
   open it. It carries its own `fyug` and `fyug-mcp`.
-- **Homebrew:** `brew install gdamron/tap/fyug`.
 - **macOS app:** the `.dmg` on the latest release holds `Fugue.app`.
 
 ## About this repository
